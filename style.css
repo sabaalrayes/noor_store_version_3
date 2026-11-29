@@ -1,0 +1,82 @@
+/* تنسيق الصفحة بالكامل */
+body {
+    background-color: #FAF5ED;
+    color: #49352B;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* تنسيق العناوين */
+h1, h2, h3 {
+    font-family: Tahoma, sans-serif;
+    color: #49352B;
+}
+
+h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+h3 {
+    font-size: 20px;
+    margin: 0;
+    margin-top: 14px;
+}
+
+/* تنسيق الفقرات */
+p {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    color: #49352B;
+    margin: 0;
+    margin-top: 8px;
+}
+
+/* تنسيق الروابط */
+a {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #49352B;
+    padding: 8px;
+}
+
+/* تنسيق الجداول */
+table {
+    background-color: #FAF5ED;
+    margin: auto;
+}
+
+td {
+    background-color: #FAF5ED;
+    text-align: right;
+    padding: 20px;
+}
+
+/* تنسيق النماذج */
+form {
+    background-color: #DFCCB7;
+    text-align: right;
+    padding: 45px;
+    margin: 0;
+}
+
+label {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #49352B;
+}
+
+input {
+    background-color: #FAF5ED;
+    color: #49352B;
+    border-color: #987658;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    padding: 12px;
+}
